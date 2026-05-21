@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 💗</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd1dc, #ffe6f2, #fff5f8);
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 30px;
+      padding: 35px 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(255, 105, 180, 0.25);
+      backdrop-filter: blur(10px);
+      z-index: 2;
+      animation: popIn 1s ease;
+    }
+
+    @keyframes popIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .heart {
+      font-size: 58px;
+      animation: heartbeat 1.4s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.15); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.1); }
+    }
+
+    h1 {
+      color: #ff5f9e;
+      margin: 15px 0 10px;
+      font-size: 2.1rem;
+    }
+
+    .subtitle {
+      color: #9b4d6d;
+      font-size: 1rem;
+      margin-bottom: 25px;
+    }
+
+    .message {
+      color: #6b3f52;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .highlight {
+      color: #ff4f93;
+      font-weight: bold;
+    }
+
+    button {
+      border: none;
+      background: #ff7eb3;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(255, 126, 179, 0.35);
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: #ff5f9e;
+      transform: translateY(-3px);
+    }
+
+    #secretMessage {
+      display: none;
+      margin-top: 20px;
+      color: #7b3f5c;
+      background: #fff0f6;
+      padding: 18px;
+      border-radius: 20px;
+      line-height: 1.7;
+      animation: fadeIn 0.7s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .floating-heart {
+      position: absolute;
+      color: rgba(255, 105, 180, 0.55);
+      font-size: 24px;
+      animation: floatUp 7s linear infinite;
+      z-index: 1;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(110vh) scale(0.8);
+        opacity: 0;
+      }
+      15% { opacity: 1; }
+      100% {
+        transform: translateY(-20vh) scale(1.4);
+        opacity: 0;
+      }
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #b15a7d;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.75rem; }
+      .message { font-size: 1rem; }
+      .card { padding: 30px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <span class="floating-heart" style="left: 10%; animation-delay: 0s;">💗</span>
+  <span class="floating-heart" style="left: 25%; animation-delay: 2s;">💕</span>
+  <span class="floating-heart" style="left: 45%; animation-delay: 4s;">💖</span>
+  <span class="floating-heart" style="left: 65%; animation-delay: 1s;">💘</span>
+  <span class="floating-heart" style="left: 85%; animation-delay: 3s;">💝</span>
+
+  <main class="card">
+    <div class="heart">💌</div>
+    <h1>Hi Bebe, I’m Sorry po</h1>
+
+    <p class="message">
+      I’m sorry kasi <span class="highlight">may ginawa pa ako</span> and hindi agad po ako nakapag join sayo sa productive day natin.
+      I know we planned to be productive together po and I’m sorry if I made you wait bebe ko or feel like hindi kita sinamahan agad.
+      <br><br>
+      I promise I’ll make it up to you. Thank you for being patient with me lablab and please po na gusto ko pa rin makasama ka sa productive 
+      day natin or anyday po bebe.
+    </p>
+
+    <button onclick="showMessage()">Click this, please po 🥺</button>
+
+    <div id="secretMessage">
+      You are special to me. I’m sorry bebe ko. Next time, I’ll do better and make sure na kasama mo ako agad. Proud ako sayo always. 💗
+      <span class="highlight">I love you so much bebe ko. Mwahhh!!</span>
+    </div>
+
+  </main>
+
+  <script>
+    function showMessage() {
+      const message = document.getElementById("secretMessage"); 
+      message.style.display = "block";  
+    }
+  </script>
+</body>
+</html>
